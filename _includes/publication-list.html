@@ -31,7 +31,9 @@
               {%- if profile -%}<a href="{{ profile | escape }}">{%- endif -%}
               {%- if name == site.author.name -%}<u>{{ name | escape }}</u>{%- else -%}{{ name | escape }}{%- endif -%}
               {%- if profile -%}</a>{%- endif -%}
-              {%- if mark != empty -%}<sup>{{ mark | escape }}</sup>{%- endif -%}
+              {%- if mark != empty -%}
+                <sup{% if mark == '*' %} class="publication__asterisk"{% endif %}>{{ mark | escape }}</sup>
+              {%- endif -%}
               {%- unless forloop.last -%},{%- endunless -%}
             </span>
           {% endfor %}

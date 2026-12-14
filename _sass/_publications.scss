@@ -90,6 +90,13 @@
   u { color: #273445; font-weight: 600; }
 }
 
+.publication__asterisk {
+  // Grow into the space above the comma without changing author line breaks.
+  display: inline-block;
+  transform: scale(1.55);
+  transform-origin: left -0.6em;
+}
+
 .publication__venue {
   margin-top: 0.16em;
   color: #535c66;
