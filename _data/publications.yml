@@ -1,0 +1,99 @@
+# Each id matches a WebP thumbnail in assets/publications/ and, for demos, an MP4.
+published:
+  # Project demos from assets/motion/ours, videos/etc and videos/wani2v/ours
+  - id: self-refine
+    title: Self-Refining Video Sampling
+    featured: true
+    video: true
+    alt: Ten examples of motion and physical interactions, including gymnastics, a bouncing tennis ball, parkour, tearing fabric and robot manipulation.
+    authors: Sangwon Jang*, Taekyung Ki*, Jaehyeong Jo*, Saining Xie, Jaehong Yoon†, Sung Ju Hwang†
+    venue: International Conference on Machine Learning
+    acronym: ICML
+    year: 2026
+    project: https://agwmon.github.io/self-refine-video/
+    paper: https://arxiv.org/abs/2601.18577
+    code: https://github.com/agwmon/self-refine-video
+
+  # Project demo, assets/videos/main_compare.mp4 (Ours and User)
+  - id: avatar-forcing
+    title: "Avatar Forcing: Real-Time Interactive Head Avatar Generation for Natural Conversation"
+    video: true
+    alt: The avatar on the left reacts to the speaker on the right.
+    authors: Taekyung Ki*, Sangwon Jang*, Jaehyeong Jo, Jaehong Yoon, Sung Ju Hwang
+    venue: Conference on Computer Vision and Pattern Recognition
+    acronym: CVPR
+    year: 2026
+    project: https://taekyungki.github.io/AvatarForcing/
+    paper: https://arxiv.org/abs/2601.00664
+    code: https://github.com/TaekyungKi/AvatarForcing
+
+  # Input, color block condition and output from figure/app_conditions/4.jpg and 4.mp4
+  - id: frame-guidance
+    title: "Frame Guidance: Training-Free Guidance for Frame-Level Control in Video Diffusion Models"
+    video: true
+    alt: The initial frame and color sketch on the left guide the video on the right as the peaks turn green, white and orange.
+    authors: Sangwon Jang*, Taekyung Ki*, Jaehyeong Jo, Jaehong Yoon, Soo Ye Kim, Zhe Lin, Sung Ju Hwang
+    venue: International Conference on Learning Representations
+    acronym: ICLR
+    year: 2026
+    project: https://frame-guidance-video.github.io/
+    paper: https://arxiv.org/abs/2506.07177
+    code: https://github.com/agwmon/frame-guidance
+
+  # Two examples from the project quiz, figure/answer.jpg
+  - id: silent-branding
+    title: "Silent Branding Attack: Trigger-free Data Poisoning Attack on Text-to-Image Diffusion Models"
+    alt: NVIDIA and KAIST logos embedded in a surfboard and a bottle label.
+    authors: Sangwon Jang, June Suk Choi, Jaehyeong Jo, Kimin Lee†, Sung Ju Hwang†
+    venue: Conference on Computer Vision and Pattern Recognition
+    acronym: CVPR
+    year: 2025
+    project: https://silent-branding.github.io/
+    paper: https://arxiv.org/abs/2503.09669
+    code: https://github.com/agwmon/silent-branding-attack
+
+  # Left: Figure 1 (static/images/main_figure.jpg). Right: FLUX-dev results (https://mudi-example.github.io/figure/1.JPG).
+  - id: mudi
+    title: Identity Decoupling for Multi-Subject Personalization of Text-to-Image Models
+    alt: A horned creature and an otter play guitar on the left. On the right, two teddy bears eat sushi and four toys ride a roller coaster.
+    authors: Sangwon Jang*, Jaehyeong Jo*, Kimin Lee†, Sung Ju Hwang†
+    venue: Conference on Neural Information Processing Systems
+    acronym: NeurIPS
+    year: 2024
+    project: https://mudi-t2i.github.io/
+    paper: https://arxiv.org/abs/2404.04243
+    code: https://github.com/agwmon/MuDI
+
+  # Figure 3, steps 30, 35 and 100 without and with frequency adaptive sampling
+  - id: tcts
+    title: Text-Conditioned Sampling Framework for Text-to-Image Generation with Masked Generative Models
+    alt: A yellow bird at three sampling steps. The bottom row uses frequency adaptive sampling to preserve background detail.
+    authors: Jaewoong Lee*, Sangwon Jang*, Jaehyeong Jo, Jaehong Yoon, Yunji Kim, Jin-Hwa Kim, Jung-Woo Ha, Sung Ju Hwang
+    venue: International Conference on Computer Vision
+    acronym: ICCV
+    year: 2023
+    paper: https://openaccess.thecvf.com/content/ICCV2023/html/Lee_Text-Conditioned_Sampling_Framework_for_Text-to-Image_Generation_with_Masked_Generative_Models_ICCV_2023_paper.html
+
+preprints:
+  # Project demos, assets/demos/droid_bottle.mp4 and droid-hole.mp4
+  - id: dreamfree
+    title: Future Representation Distillation for Imagination-free World Action Models
+    featured: true
+    video: true
+    alt: A robot arm stands a bottle upright and places a ring over a peg.
+    authors: Jaehyeong Jo*, Sangwon Jang*, Sihyun Yu, Seonghyeon Ye, Yekyung Nah, Hojung Jung, Kimin Lee†, Sung Ju Hwang†
+    venue: Preprint
+    year: 2026
+    highlight: Real-time control with a 14B backbone (11 Hz)
+    project: https://harryjo97.github.io/dreamfree/
+    paper: https://arxiv.org/abs/2611.04527
+    code: https://github.com/harryjo97/dreamfree
+
+  # Figure 5, Glaze column, SD-VAE and SRL-VAE
+  - id: srl-vae
+    title: Enhancing Variational Autoencoders with Smooth Robust Latent Encoding
+    alt: Reconstructions of an antelope from the same perturbed image using SD-VAE on the left and SRL-VAE on the right.
+    authors: Hyomin Lee*, Minseon Kim*, Sangwon Jang, Jongheon Jeong, Sung Ju Hwang
+    venue: Preprint
+    year: 2025
+    paper: https://www.arxiv.org/abs/2504.17219

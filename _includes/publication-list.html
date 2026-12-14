@@ -1,0 +1,51 @@
+<div class="publication-list">
+  {% for pub in include.items %}
+    {% assign media = '/assets/publications/' | append: pub.id | relative_url %}
+    {% assign destination = pub.project | default: pub.paper %}
+    <article class="publication{% if pub.featured %} publication--featured{% endif %}">
+      <div class="publication__preview">
+        <a href="{{ destination }}" tabindex="-1"{% if pub.video %} aria-label="{{ pub.alt | escape }}"{% endif %}>
+          {% if pub.video %}
+            <video width="576" height="324" muted loop playsinline preload="none"
+                   poster="{{ media }}.webp" src="{{ media }}.mp4"></video>
+          {% else %}
+            <img width="576" height="324" loading="lazy" decoding="async"
+                 src="{{ media }}.webp" alt="{{ pub.alt | escape }}">
+          {% endif %}
+        </a>
+        {% if pub.video %}
+          <button type="button" hidden aria-label="Play preview" aria-describedby="{{ pub.id }}-title">
+            <i class="fas fa-play" aria-hidden="true"></i>
+          </button>
+        {% endif %}
+      </div>
+      <div class="publication__info">
+        <h3 id="{{ pub.id }}-title"><a href="{{ destination }}">{{ pub.title | escape }}</a></h3>
+        <div class="publication__authors">
+          {% assign authors = pub.authors | split: ', ' %}
+          {% for author in authors %}
+            {% assign name = author | remove: '*' | remove: '†' | strip %}
+            {% assign mark = author | remove: name | strip %}
+            {% assign profile = site.data.author_links[name] %}
+            <span>
+              {%- if profile -%}<a href="{{ profile | escape }}">{%- endif -%}
+              {%- if name == site.author.name -%}<u>{{ name | escape }}</u>{%- else -%}{{ name | escape }}{%- endif -%}
+              {%- if profile -%}</a>{%- endif -%}
+              {%- if mark != empty -%}<sup>{{ mark | escape }}</sup>{%- endif -%}
+              {%- unless forloop.last -%},{%- endunless -%}
+            </span>
+          {% endfor %}
+        </div>
+        <div class="publication__venue">
+          {{ pub.venue }}{% if pub.acronym %} <strong>({{ pub.acronym }})</strong>{% endif %},&nbsp;{{ pub.year }}
+          {% if pub.highlight %}<span class="publication__highlight">{{ pub.highlight | escape }}</span>{% endif %}
+        </div>
+        <div class="publication__links">
+          {% if pub.project %}<a href="{{ pub.project }}"><i class="fas fa-globe" aria-hidden="true"></i> Project</a>{% endif %}
+          <a href="{{ pub.paper }}"><i class="fas fa-file-alt" aria-hidden="true"></i> Paper</a>
+          {% if pub.code %}<a href="{{ pub.code }}"><i class="fab fa-github" aria-hidden="true"></i> Code</a>{% endif %}
+        </div>
+      </div>
+    </article>
+  {% endfor %}
+</div>
