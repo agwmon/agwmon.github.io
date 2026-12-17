@@ -27,11 +27,11 @@ published:
     paper: https://arxiv.org/abs/2601.00664
     code: https://github.com/TaekyungKi/AvatarForcing
 
-  # Input, color block condition and output from figure/app_conditions/4.jpg and 4.mp4
+  # Color blocks, style reference and keyframes from figure/app_conditions/4, 2 and 1
   - id: frame-guidance
     title: "Frame Guidance: Training-Free Guidance for Frame-Level Control in Video Diffusion Models"
     video: true
-    alt: The initial frame and color sketch on the left guide the video on the right as the peaks turn green, white and orange.
+    alt: A color sketch guides a mountain landscape, a watercolor guides a busy street, and three keyframes guide an SUV around a bend.
     authors: Sangwon Jang*, Taekyung Ki*, Jaehyeong Jo, Jaehong Yoon, Soo Ye Kim, Zhe Lin, Sung Ju Hwang
     venue: International Conference on Learning Representations
     acronym: ICLR
