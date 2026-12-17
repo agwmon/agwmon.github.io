@@ -53,15 +53,17 @@ Last updated: Nov. 3, 2026
   </div>
 </div>
 
-<h2 id="publications">
-  <span id="publications--equal-contribution---equal-advising">Publications</span>
+<h2 id="preprints">
+  Preprints
   <span class="publication-note">* Equal contribution &nbsp; † Equal advising</span>
 </h2>
 
-{% include publication-list.html items=site.data.publications.published %}
-
-## Preprints
-
 {% include publication-list.html items=site.data.publications.preprints %}
+
+<h2 id="publications">
+  <span id="publications--equal-contribution---equal-advising">Publications</span>
+</h2>
+
+{% include publication-list.html items=site.data.publications.published %}
 
 <script defer src="{{ '/assets/js/publications.js' | relative_url }}"></script>
