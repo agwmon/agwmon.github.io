@@ -20,7 +20,7 @@
         {% endif %}
       </div>
       <div class="publication__info">
-        <h3 id="{{ pub.id }}-title"><a href="{{ destination }}">{{ pub.title | escape }}</a></h3>
+        <h3 id="{{ pub.id }}-title"><span>{{ pub.title | escape }}</span></h3>
         <div class="publication__authors">
           {% assign authors = pub.authors | split: ', ' %}
           {% for author in authors %}

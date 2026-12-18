@@ -36,7 +36,7 @@ Contact: sangwon.jang [at] kaist.ac.kr
 
 I am a PhD student at KAIST ([MLAI Lab](https://www.mlai-kaist.com/)), working under the supervision of [Sung Ju Hwang](http://www.sungjuhwang.com/).
 
-My research focuses on computer vision, particularly generative modeling and representation learning. I'm interested in how **generative learning** shapes **visual representations** and how we can use them for tasks such as <span style="color: rgb(40, 80, 180);">**robotic manipulation**</span>.
+I am interested in **world models for embodied agents**. In particular, I explore how **generative modeling** can help agents learn multimodal representations that enable them to anticipate physical interactions and guide their actions.
 
 Last updated: Nov. 3, 2026
 
@@ -62,6 +62,7 @@ Last updated: Nov. 3, 2026
 
 <h2 id="publications">
   <span id="publications--equal-contribution---equal-advising">Publications</span>
+  <span class="publication-note">(Full publication list on <a href="{{ site.author.googlescholar | escape }}">Google Scholar</a>)</span>
 </h2>
 
 {% include publication-list.html items=site.data.publications.published %}
